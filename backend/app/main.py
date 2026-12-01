@@ -162,7 +162,7 @@ async def run_test(req: RunRequest | None = None):
             journey["findings"] = analyze(
                 journey["persona"],
                 journey
-            )
+    )
 
         report = save_run(
             journeys,
